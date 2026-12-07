@@ -1,0 +1,4 @@
+feature_type,train_shape,val_shape,test_shape,vocabulary_size,feature_format
+CountVectorizer,"(48957, 50000)","(10491, 50000)","(10491, 50000)",50000,sparse
+TF-IDF,"(48957, 50000)","(10491, 50000)","(10491, 50000)",50000,sparse
+Word2Vec-average,"(48957, 100)","(10491, 100)","(10491, 100)",15379,dense

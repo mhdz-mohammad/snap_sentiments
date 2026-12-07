@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted
+stacking_meta_logistic_regression,0.8606424554379944,0.862473031983173,0.8606255240727474,0.8604622613214143,0.8624608118460222,0.8606424554379944,0.8604646511638093
